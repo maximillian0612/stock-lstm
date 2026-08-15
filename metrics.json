@@ -1,0 +1,30 @@
+{
+  "naive_baseline": {
+    "mae": 2.012479041833334,
+    "rmse": 2.7221328575020425,
+    "mape": 1.1575270607676036,
+    "directional_accuracy": 0.0033333333333333335
+  },
+  "linear_regression": {
+    "mae": 2.131772687643363,
+    "rmse": 2.8243697313224745,
+    "mape": 1.2301212191179882,
+    "directional_accuracy": 0.5066666666666667
+  },
+  "lstm": {
+    "mae": 2.006696432953414,
+    "rmse": 2.722336735975781,
+    "mape": 1.156202041330065,
+    "directional_accuracy": 0.535
+  },
+  "lookback": 60,
+  "n_train_sequences": 2338,
+  "n_test_sequences": 600,
+  "train_start": "2013-01-02",
+  "train_end": "2022-07-13",
+  "test_start": "2022-07-14",
+  "test_end": "2024-11-29",
+  "epochs_trained": 7,
+  "random_state": 42,
+  "trained_at": "2026-08-15T13:07:08"
+}
